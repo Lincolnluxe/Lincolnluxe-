@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>💌 Newbie palang this, need kopa e enhance</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="card">
+
+    <!-- Button muna -->
+    <div id="start">
+        <h2>Sample code muna HAHAHA 💖</h2>
+        <button onclick="showLetter()">Start mo toh kupal</button>
+    </div>
+
+    <!-- Love letter (hidden muna) -->
+    <div id="letter" style="display:none;">
+        <h1>Pineda Mart Ahron💖</h1>
+
+        <p>
+            Dentech 242.
+        </p>
+
+        <p>
+            
+        </p>
+
+     
+    </div>
+
+</div>
+
+<script>
+function showLetter() {
+    document.getElementById("start").style.display = "none";
+    document.getElementById("letter").style.display = "block";
+}
+</script>
+
+</body>
+</html>
